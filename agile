@@ -1,0 +1,35 @@
+
+          Scrum
+->Scrum is a specific framework for implementing the broader philosophy of Agile project management,
+ which emphasizes iterative development, collaboration, and responding to change
+->It describes a set of meetings, tools, and roles for efficient project delivery
+->Daily Scrum: Daily scrum is a 15 minute daily meeting used by the development team to integrate activities 
+to create a plan for the next 24 hours of development.
+->Delivers work in sprints or iterations
+->Prescriptive, with fixed events and roles
+
+
+       Kanban
+->Kanban is an agile methodology that visually manages workflow, limits work-in-progress, and improves efficiency.
+->It works within the broader Agile philosophy by using a visual board to track tasks as cards moving through project stages (columns)
+->Delivers work continuously as it's completed
+->Allows for changes at any time
+->It is critical to understand the visualization of workflow stages in the task execution pipeline.
+  Kanban board provides a simple way to understand the process
+
+    situation Agile Testing is useful
+ Saves time
+* Implementing agile testing helps to make cost estimates more transparent and thus helps to save time and money.
+Reduces documentation
+* It requires less documentation to execute agile testing.
+Enhances software productivity
+* Agile testing helps to reduce errors, improve product quality, and enhance software productivity.
+Higher efficiency
+*In agile software testing the work is divided into small parts thus developer can focus more easily and complete one part first and then move on to the next part. This approach helps to identify minor inconsistencies and higher efficiency.
+Improve product quality
+* In agile testing, regular feedback is obtained from the user and other stakeholders, which helps to enhance the software product quality
+
+    Test-Driven Development -TDD
+->Test-Driven Development (TDD) is a Software development method in which you write Automation Tests before the actual development process starts, which is coding.
+->three steps are  writing a unit test, coding to pass the test, and then refactoring the code
+->It verify that the code is always tested and improved in small, manageable steps.
